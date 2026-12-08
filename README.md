@@ -14,6 +14,24 @@ EVScope is an interactive data analytics dashboard designed to explore electric 
 - Interactive Filters: Explore the data using available filters.
 - Data Visualization: Understand market patterns through interactive charts and dashboards.
 
+## 📸 Dashboard Screenshots
+
+### 1. Overview
+![Overview](public/evscope-overview.png)
+
+### 2. Market Analysis
+![Market Analysis](public/evscope-market-analysis.png)
+
+### 3. Data Explorer
+![Data Explorer](public/evscope-data-explorer.png)
+
+## 📊 Key Insights
+
+- Total EV registrations recorded in the dataset: approximately 11.24 million.
+- Two Wheelers (NT) represent the largest vehicle category.
+- Uttar Pradesh has the highest state-wise EV registrations.
+- The dashboard helps explore EV adoption trends across years, vehicle categories, and states.
+
 🛠️ Tech Stack
 
 - React.js
@@ -59,3 +77,10 @@ The objective of EVScope is to transform EV registration data into meaningful in
 ---
 
 Developed as a Data Analytics Portfolio Project.
+
+## 🚀 Future Improvements
+
+- Add manufacturer-wise analysis.
+- Include monthly EV registration trends.
+- Integrate more recent EV registration data.
+- Expand interactive visualizations.
