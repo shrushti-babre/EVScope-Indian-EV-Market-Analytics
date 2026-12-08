@@ -74,9 +74,6 @@ Open the local URL shown in your terminal.
 
 The objective of EVScope is to transform EV registration data into meaningful insights that help users understand electric vehicle adoption patterns and explore the Indian EV market.
 
----
-
-Developed as a Data Analytics Portfolio Project.
 
 ## 🚀 Future Improvements
 
