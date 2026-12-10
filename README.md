@@ -14,6 +14,22 @@ EVScope is an interactive data analytics dashboard designed to explore electric 
 - Interactive Filters: Explore the data using available filters.
 - Data Visualization: Understand market patterns through interactive charts and dashboards.
 
+## Data Analysis
+
+### Python & Pandas
+- Dataset inspection and profiling
+- Duplicate and missing-value checks
+- Registration analysis by year, state and vehicle category
+- Year-over-year growth analysis
+
+### SQL
+- Dataset summary and aggregation
+- State-wise and category-wise analysis
+- Year-over-year growth queries
+- Data quality checks and cross-dataset validation
+
+Analysis scripts and SQL queries are available in the `data-analysis` folder.
+
 ## 📸 Dashboard Screenshots
 
 ### 1. Overview
@@ -32,14 +48,24 @@ EVScope is an interactive data analytics dashboard designed to explore electric 
 - Uttar Pradesh has the highest state-wise EV registrations.
 - The dashboard helps explore EV adoption trends across years, vehicle categories, and states.
 
-🛠️ Tech Stack
+## 🛠️ Tech Stack
 
+### Data Analysis
+- Python
+- Pandas
+- SQL (SQL Server)
+
+### Data Visualization & Dashboard
 - React.js
-- Vite
 - JavaScript
 - Recharts
 - CSS
 - Lucide React
+
+### Development Tools
+- VS Code
+- Git & GitHub
+- Vite
 
 📁 Dataset
 
